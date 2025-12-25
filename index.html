@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sundara Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Volkhov:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <header class="navbar">
+    <div class="logo">
+      Sundara Travels <i class="fa-solid fa-plane-departure"></i>
+    </div>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Destination</a>
+      <a href="#">Tour</a>
+      <a href="#">Blog</a>
+      
+    </nav>
+
+    <!-- Desktop Auth Buttons -->
+    <div class="auth-buttons desktop-auth">
+      <a href="#" class="login-btn">Login</a>
+      <a href="#" class="signup-btn">Sign up</a>
+    </div>
+
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1>Kick off your exciting <span>journey</span> with us.</h1>
+        <p>You name the place, we’ll do the advice. You just pack the bag and act surprised when the trip becomes super-hit!</p>
+        <a href="#" class="btn-discover">Explore More</a>
+      </div>
+
+      <div class="hero-image">
+        <img src="Vadivel Tavel.png" alt="Traveler">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sign up Steps  -->
+  <section class="steps-section">
+    <div class="container">
+      <div class="steps-header">
+        <h2>Things you need <span>to do</span></h2>
+        <p>Experience stress-free travel with curated plans, trusted safety, and fair pricing.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-file-signature"></i>
+          </div>
+          <h3>Sign Up</h3>
+          <p>Manages end-to-end planning and processing activities.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <h3>Cost-effective choice</h3>
+          <p>Once you’re in, grab exclusive offers and the best rates.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="icon-box">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <h3>Bucket-list adventure</h3>
+          <p>Start exploring a world of thrilling travel experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deals  -->
+  <section class="deals-section">
+    <div class="container">
+      <div class="deals-header">
+        <h2>Limited-time offers <span>& discounts</span></h2>
+        <p>Discover early booking offers & begin planning your getaway.</p>
+      </div>
+
+      <div class="deals-grid">
+     
+        <div class="deal-card">
+          <div class="card-image">
+            <img src="japan.jpg" alt="Tokyo">
+          </div>
+          <div class="card-info">
+            <div class="card-top">
+              <h3>Tokyo</h3>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="card-bottom">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Japan</span>
+              <div class="price">
+                <span class="old-price">₹85k</span>
+                <span class="new-price">₹75k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+     
+        <div class="deal-card">
+          <div class="card-image">
+            <img src="maldives.jpg" alt="Maldives">
+          </div>
+          <div class="card-info">
+            <div class="card-top">
+              <h3>Maldives</h3>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+            </div>
+            <div class="card-bottom">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> Indonesia</span>
+              <div class="price">
+                <span class="old-price">₹75k</span>
+                <span class="new-price">₹65k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    
+        <div class="deal-card">
+          <div class="card-image">
+            <img src="paris.jpg" alt="Paris">
+          </div>
+          <div class="card-info">
+            <div class="card-top">
+              <h3>Paris</h3>
+              <span class="rating"><i class="fa-solid fa-star"></i> 4.4</span>
+            </div>
+            <div class="card-bottom">
+              <span class="location"><i class="fa-solid fa-location-dot"></i> France</span>
+              <div class="price">
+                <span class="old-price">₹65k</span>
+                <span class="new-price">₹55k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button class="nav-btn prev"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="nav-btn next active"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vacation Plans Section -->
+  <section class="vacation-plans">
+    <div class="container">
+      <header class="section-header">
+        <h1>Best <span>vacation plan</span></h1>
+        <p>Plan your perfect vacation with our travel agency. Choose among hundreds of all-inclusive offers!</p>
+
+      </header>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="card-content">
+            <div class="card-row">
+              <h3>Rome, Italy</h3>
+              <span class="price">$5.42k</span>
+            </div>
+            <div class="card-footer">
+              <span class="duration"><i class="fa-solid fa-calendar-days"></i> 10 Days</span>
+              <span class="rating">⭐ 4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1514539079130-25950c84af65?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="card-content">
+            <div class="card-row">
+              <h3>London, UK</h3>
+              <span class="price">$2.42k</span>
+            </div>
+            <div class="card-footer">
+              <span class="duration"><i class="fa-solid fa-calendar-days"></i> 07 Days</span>
+              <span class="rating">⭐ 4.7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1590559899731-a382839e5549?q=80&w=1000&auto=format&fit=crop');"></div>
+          <div class="card-content">
+            <div class="card-row">
+              <h3>Osaka, Japan</h3>
+              <span class="price">$5.42k</span>
+            </div>
+            <div class="card-footer">
+              <span class="duration"><i class="fa-solid fa-calendar-days"></i> 10 Days</span>
+              <span class="rating">⭐ 4.8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br>
+    </div>
+    <div class="slider-nav">
+        <button class="nav-btn prev"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="nav-btn next active"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+  </section>
+
+
+  <!-- Review about us  -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="testimonials-grid">
+        
+     
+        <div class="testimonials-content">
+          <h2>What people say <br> <span>about us.</span></h2>
+          <p>Our Clients send us bunch of smilies with our services and we love them.</p>
+          
+          <div class="testimonial-nav">
+            <button class="nav-arrow prev"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="nav-arrow next active"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Right Column: Card Stack -->
+        <div class="testimonials-stack">
+          
+          <!-- Background Card (Chris Thomas) -->
+          <div class="testimonial-card background-card">
+            <p class="quote">"On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next."</p>
+            <div class="client-info">
+              <h4>Chris Thomas</h4>
+              <span>CEO of Red Button</span>
+            </div>
+          </div>
+
+          
+          <div class="testimonial-card foreground-card">
+            <!-- reviewer photo  -->
+            <div class="client-avatar">
+              <img src="Arv Passport photo.PNG" alt="AravindPhoto">
+            </div>
+            
+            <p class="quote">"The trip was organized perfectly from start to finish. We didn't have to worry about a single detail, allowing us to truly soak in the culture and beauty of the region. Highly recommended for anyone looking for a stress-free adventure!"</p>
+            
+            <div class="client-info">
+              <h4>Aravind Pandian M</h4>
+              <span>Chennai, Indian</span>
+            </div>
+
+            <!-- Plane icon near review -->
+            <div class="decor-planes">   
+              <i class="fa-solid fa-plane plane-1"></i>
+              <i class="fa-solid fa-plane plane-2"></i>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- Blog Section -->
+  <section class="blog-section">
+    <div class="container">
+      
+      <div class="section-header">
+        <h1>Get update with <span>latest blog</span></h1>
+      </div>
+
+      <div class="blog-grid">
+        
+        <!-- Blog Card 1 -->
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="europe.jpg" alt="European Street">
+          </div>
+          <div class="blog-content">
+            <h3>The Amazing Difference a Year of Travelling.</h3>
+            <span class="blog-date">December 12, 2024</span>
+          </div>
+        </article>
+
+        <!-- Blog Card 2 -->
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=400&auto=format&fit=crop" alt="Beach Pier">
+          </div>
+          <div class="blog-content">
+            <h3>Travel far enough, you meet yourself.</h3>
+            <span class="blog-date">January 08, 2025</span>
+          </div>
+        </article>
+
+        <!-- Blog Card 3 -->
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=400&auto=format&fit=crop" alt="African Architecture">
+          </div>
+          <div class="blog-content">
+            <h3>How to Save Money While Visiting Africa.</h3>
+            <span class="blog-date">March 24, 2025</span>
+          </div>
+        </article>
+
+        <!-- Blog Card 4 -->
+        <article class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=400&auto=format&fit=crop" alt="Mountains">
+          </div>
+          <div class="blog-content">
+            <h3>Reflections on 5 Months of Travel: Time to Hang</h3>
+            <span class="blog-date">June 26, 2025</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Pagination Dots -->
+      <div class="blog-pagination">
+        <span class="dot"></span>
+        <span class="dot active"></span>
+        <span class="dot"></span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Newsletter Section (The Orange/Green Card) -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-content">
+          <h2>Subscribe and get exclusive <br> deals & offer</h2>
+          
+          <form class="subscribe-form" action="#">
+            <div class="input-group">
+              <span class="icon"><i class="fa-regular fa-envelope"></i></span>
+              <input type="email" placeholder="Enter your mail" required>
+              <button type="submit">Subscribe</button>
+            </div>
+          </form>
+        </div>
+        
+        <!-- Decorative Elements  -->
+        <div class="circle-decor"></div>
+        <div class="palm-decor"><i class="fa-solid fa-umbrella-beach"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+
+        <div class="footer-col brand-col">
+          <div class="logo">
+            Sundara Travels <i class="fa-solid fa-plane-departure"></i>
+          </div>
+          <p>Effortless booking and <br> Complete command of your itinerary.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="active"><i class="fa-brands fa-instagram"></i></a> <!-- Active class for orange/green bg -->
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Links  -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Logistic</a></li>
+            <li><a href="#">Privacy & Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#">Help/FAQ</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Affiliates</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>More</h4>
+          <ul>
+            <li><a href="#">Press Centre</a></li>
+            <li><a href="#">Our Blog</a></li>
+            <li><a href="#">Low fare tips</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+ 
+      <div class="footer-bottom">
+        <p>Copyright, Sundara Travels 2025. All rights reserved.</p>
+        <div class="footer-terms">
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body>
+</html>
